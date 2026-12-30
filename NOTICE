@@ -1,0 +1,79 @@
+Points on Null Affine Sections in Almost Every Direction Obey the Sharp Dimension Bound from Log-Squared Order Unconditionally and Logarithmic Order under a Wave Estimate
+Version 1. Third-Party Notices and Attribution.
+
+Copyright (C) Dave Goel 2026--now. All rights reserved for new Lean work and documentation.
+
+All new Lean source files, verification scripts, and documentation authored by
+Dave Goel in this repository are governed by the root LICENSE file. The
+following third-party Lean files are vendored or adapted from upstream Apache
+License 2.0 repositories and remain subject to the Apache License, Version 2.0
+(full license text in licenses/Apache-2.0.txt and subproject third_party/
+license files):
+
+Appendix C (lean/appendix_c_sparse_covers/):
+1. lean/appendix_c_sparse_covers/third_party/PaperLib/ (12 unmodified files)
+   - Analysis/TwoEndsFurstenberg/Frostman.lean
+   - MeasureTheory/Geometric/{AhlforsRegular,DyadicContent,FrostmanLemma,PackingMeasure,PackingPreMeasure,PointwiseFrostman}.lean
+   - Topology/MetricSpace/{AssouadDimension,BiLipschitz,BoxDimension,Doubling,LowerBoxDimension}.lean
+   - Upstream repository: https://github.com/google-deepmind/formal-papers
+   - Copyright: The PaperLib contributors
+   - Upstream license: Apache License, Version 2.0
+     (licenses/Apache-2.0.txt; lean/appendix_c_sparse_covers/third_party/LICENSE-PaperLib)
+   - Modifications: none.
+
+2. lean/appendix_c_sparse_covers/third_party/TauCeti/ (12 unmodified files)
+   - Algebra/BigOperators/Finset/Range.lean, Algebra/BigOperators/Intervals.lean
+   - Algebra/Order/BigOperators/Fin.lean, Algebra/Order/BigOperators/GroupWithZero/Finset.lean
+   - Algebra/Order/Floor/Semifield.lean, Analysis/Real/Sqrt.lean
+   - Analysis/SpecialFunctions/Pow/{Bounds,NNReal,Real,Scaling}.lean
+   - MeasureTheory/Measure/Hausdorff.lean, Topology/MetricSpace/Antilipschitz.lean
+   - Upstream repository: https://github.com/TauCetiProject/TauCeti
+   - Copyright: Copyright (c) 2026 The Tau Ceti contributors
+   - Upstream license: Apache License, Version 2.0
+     (licenses/Apache-2.0.txt; lean/appendix_c_sparse_covers/third_party/LICENSE-TauCeti)
+   - Modifications: none.
+
+Appendix D (lean/appendix_d_hausdorff_dimension/):
+3. lean/appendix_d_hausdorff_dimension/third_party/PaperLib/ (4 unmodified files)
+   - Upstream repository: https://github.com/google-deepmind/formal-papers
+     commit a83cc06f548cf3e81555fba2de928e8d66fbe8e5
+   - Copyright: The PaperLib contributors (Google DeepMind Formal Papers)
+   - Upstream license: Apache License, Version 2.0
+     (licenses/Apache-2.0.txt; lean/appendix_d_hausdorff_dimension/third_party/LICENSE-PaperLib)
+   - Modifications: none.
+
+4. lean/appendix_d_hausdorff_dimension/NullSections/External/ (3 files)
+   - Tree.lean, AnalyticSet.lean, AnalyticSigmaAlgebra.lean
+   - Author: KT. Wu. Copyright (c) 2026 KT. Wu.
+   - Upstream repository: https://github.com/LeanPool/lean-pool
+     commit ede55b0455a05c132cc423ba48e64d36c0958b00
+     folder LeanPool/BicausalOT/BicausalOT/DescriptiveSetTheory/
+   - Upstream license: Apache License, Version 2.0
+     (licenses/Apache-2.0.txt; lean/appendix_d_hausdorff_dimension/third_party/LICENSE-LeanPool)
+   - Modifications: relative imports in AnalyticSigmaAlgebra.lean and Tree.lean
+     refer to the local module names.
+
+Appendix E (lean/appendix_e_plane_induction/):
+5. lean/appendix_e_plane_induction/third_party/PaperLib/ (3 files)
+   - MeasureTheory/Geometric/DyadicContent.lean, FrostmanLemma.lean;
+     Analysis/TwoEndsFurstenberg/Frostman.lean
+   - Upstream repository: https://github.com/google-deepmind/formal-papers
+     commit 670b86ea99533d6d4b76c10eda151b2b3bb4d0ea
+   - Copyright: The PaperLib contributors (Google DeepMind Formal Papers)
+   - Upstream license: Apache License, Version 2.0 (licenses/Apache-2.0.txt)
+   - Modifications: in FrostmanLemma.lean the import of an unused file is
+     replaced by the Mathlib import that came with it (noted at the head of
+     the file); the other two files are unchanged.
+
+6. lean/appendix_e_plane_induction/NullSections/External/ (3 files)
+   - Tree.lean, AnalyticSet.lean, AnalyticSigmaAlgebra.lean
+   - Author: KT. Wu. Copyright (c) 2026 KT. Wu.
+   - Upstream repository: https://github.com/LeanPool/lean-pool
+     commit 421cfbd3592994650d3ca903da6205f6ffdc3407
+     folder LeanPool/BicausalOT/BicausalOT/DescriptiveSetTheory/
+   - Upstream license: Apache License, Version 2.0 (licenses/Apache-2.0.txt)
+   - Modifications: import lines name the files of this folder, and one line
+     of a comment in AnalyticSet.lean is left out (noted at the head of each
+     changed file).
+
+Lean 4.37.1, Mathlib 4.37.1, and their dependencies retain their respective licenses.

@@ -1,0 +1,25 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "NullSections.null_sections",
+    "NullSections.exceptional_directions",
+    "NullSections.mass_product",
+    "NullSections.moving_measurable",
+    "NullSections.label_ratio",
+    "NullSections.zero_length",
+    "NullSections.singleton_sections",
+    "NullSections.null_sections_shading",
+    "NullSections.null_sections_direct",
+    "NullSections.exceptional_exact_range",
+    "NullSections.mass_product_direct",
+    "NullSections.ratios_direct"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

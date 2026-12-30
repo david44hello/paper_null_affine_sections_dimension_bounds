@@ -1,0 +1,19 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "SparseCovers.lemma_2_1",
+    "SparseCovers.theorem_3_1_ae",
+    "SparseCovers.theorem_3_1_exceptional",
+    "SparseCovers.corollary_1_1_ae",
+    "SparseCovers.corollary_1_1_exceptional",
+    "SparseCovers.theorem_4_1_ae",
+    "SparseCovers.theorem_4_1_exceptional"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

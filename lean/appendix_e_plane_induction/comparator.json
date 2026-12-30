@@ -1,0 +1,23 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "NullSections.theorem_1_1",
+    "NullSections.theorem_1_2",
+    "NullSections.all_orders_bound",
+    "NullSections.sharp_range",
+    "NullSections.sharp_example",
+    "NullSections.proposition_2_1",
+    "NullSections.corollary_6_1",
+    "NullSections.singleton_sections",
+    "NullSections.half_parameter",
+    "NullSections.low_parameter",
+    "NullSections.example_nineteen"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

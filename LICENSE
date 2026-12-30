@@ -1,0 +1,15 @@
+Copyright (C) Dave Goel 2026--now. All rights reserved.
+
+This reservation covers Dave Goel's new Lean source files, scripts, and
+documentation in this repository. The manuscript retains its separate terms.
+
+Third-party vendored and adapted files under:
+- lean/appendix_c_sparse_covers/third_party/
+- lean/appendix_d_hausdorff_dimension/third_party/
+- lean/appendix_d_hausdorff_dimension/NullSections/External/
+- lean/appendix_e_plane_induction/third_party/
+- lean/appendix_e_plane_induction/NullSections/External/
+are by other authors and remain under their upstream Apache License 2.0 terms
+in licenses/Apache-2.0.txt (and the companion license files under each
+subproject's third_party/ folder). See NOTICE for authors, sources, and
+modifications.
